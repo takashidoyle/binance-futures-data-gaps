@@ -1,0 +1,1140 @@
+file,contract,first_missing_utc,last_missing_utc,hours,found_in
+"klines, monthly",FILUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",FLMUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",FLOWUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",FTMUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",GRTUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",GTCUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",HBARUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",HOTUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",IMXUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",IOTAUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",KNCUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",KSMUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",LINAUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",LITUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",LRCUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",LTCUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",LUNAUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",MANAUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",MASKUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",MKRUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",NEARUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",OCEANUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",OGNUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",OMGUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",ONEUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",PEOPLEUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",RLCUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",ROSEUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",RSRUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",RVNUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",SANDUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",SKLUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",SOLUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",STORJUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",SUSHIUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",TRBUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",TRXUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",UNFIUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",VETUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",WAVESUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",XEMUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",XLMUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",XRPUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",YFIIUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",YFIUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",ZECUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",ZENUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",ZILUSDT,2022-02-26 00:00,2022-02-28 23:00,72,daily file
+"klines, monthly",FILUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",FLMUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",FLOWUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",FTMUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",GMTUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",GRTUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",GTCUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",HBARUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",HOTUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",IMXUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",IOTAUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",KNCUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",KSMUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",LINAUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",LITUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",LRCUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",LTCUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",LUNAUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",MANAUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",MASKUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",MKRUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",NEARUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",OCEANUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",OGNUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",OMGUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",ONEUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",PEOPLEUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",RLCUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",ROSEUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",RSRUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",RVNUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",SANDUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",SKLUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",SOLUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",STORJUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",SUSHIUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",TRBUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",TRXUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",UNFIUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",VETUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",WAVESUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",XEMUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",XLMUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",XRPUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",YFIIUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",YFIUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",ZECUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",ZENUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",ZILUSDT,2022-04-01 00:00,2022-04-02 23:00,48,daily file
+"klines, monthly",BNXUSDT,2022-04-17 00:00,2022-04-17 23:00,24,daily file
+"klines, monthly",BNXUSDT,2022-06-09 00:00,2022-06-09 23:00,24,daily file
+"klines, monthly",BNXUSDT,2022-08-10 00:00,2022-08-12 23:00,72,daily file
+"klines, monthly",BNXUSDT,2023-02-01 00:00,2023-02-11 03:00,244,daily file
+"klines, monthly and daily",1000BONKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000CATUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000FLOKIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000LUNCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000PEPEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000RATSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000SATSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000SHIBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1000XECUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1INCHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",1MBABYDOGEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AAVEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ACEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ACHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ADAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AERGOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AEVOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AGLDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ALGOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ALICEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ALPACAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ALPHAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ALTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AMBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ANKRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",APEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",API3USDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",APTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ARBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ARKMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ARKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ARPAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ARUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ASTRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ATAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ATOMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AUCTIONUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AVAXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AXLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",AXSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BADGERUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BAKEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BALUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BANANAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BANDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BATUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BCHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BEAMXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BELUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BICOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BIGTIMEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BLURUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BLZUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BNBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BNTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BNXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BOMEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BONDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BRETTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BSVUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BSWUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BTCDOMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",BTCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",C98USDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CAKEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CATIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CELOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CELRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CFXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CHESSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CHRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CHZUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CKBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",COMBOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",COMPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",COSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",COTIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CRVUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CTSIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",CYBERUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DARUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DASHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DEFIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DENTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DIAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DODOXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DOGEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DOGSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DOTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DUSKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DYDXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",DYMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",EDUUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",EGLDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",EIGENUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ENAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ENJUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ENSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",EOSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ETCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ETHFIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ETHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ETHWUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FETUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FIDAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FILUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FIOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FLMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FLOWUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FLUXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FTMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",FXSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GALAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GASUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GHSTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GLMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GMTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GMXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GOATUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GRTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GTCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",GUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HBARUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HFTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HIFIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HIGHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HMSTRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HOOKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",HOTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ICPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ICXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",IDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ILVUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",IMXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",INJUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",IOSTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",IOTAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",IOTXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",IOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",JASMYUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",JOEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",JTOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",JUPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",KASUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",KAVAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",KDAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",KEYUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",KNCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",KSMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LDOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LEVERUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LINAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LINKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LISTAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LITUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LOKAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LOOMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LPTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LQTYUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LRCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LSKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LTCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",LUNA2USDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MAGICUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MANAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MANTAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MASKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MAVIAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MAVUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MBOXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MEMEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",METISUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MEWUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MINAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MKRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MOODENGUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MOVRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MTLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",MYROUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NEARUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NEIROETHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NEIROUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NEOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NFPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NKNUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NMRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NOTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NTRNUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",NULSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",OGNUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",OMGUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",OMNIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",OMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ONDOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ONEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ONGUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ONTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",OPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ORBSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ORDIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",OXTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PENDLEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PEOPLEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PERPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PHBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PIXELUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",POLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",POLYXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",POPCATUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PORTALUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",POWRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",PYTHUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",QNTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",QTUMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",QUICKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RAREUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RDNTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",REEFUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",REIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RENDERUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RENUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",REZUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RIFUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RLCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RONINUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ROSEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RPLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RSRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RUNEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",RVNUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SAFEUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SAGAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SANDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SANTOSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SCRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SEIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SFPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SKLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SNXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SOLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SPELLUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SSVUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",STEEMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",STGUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",STMXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",STORJUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",STRKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",STXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SUIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SUNUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SUPERUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SUSHIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SXPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SYNUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",SYSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TAOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",THETAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TIAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TLMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TNSRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TOKENUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TONUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TRBUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TRUUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TRXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TURBOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",TWTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",UMAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",UNFIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",UNIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",USDCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",USTCUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",UXLINKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",VANRYUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",VETUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",VIDTUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",VOXELUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",WAXPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",WIFUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",WLDUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",WOOUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",WUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XAIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XEMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XLMUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XMRUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XRPUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XTZUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XVGUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",XVSUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",YFIUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",YGGUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZECUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZENUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZETAUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZILUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZKUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZROUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"klines, monthly and daily",ZRXUSDT,2024-10-28 20:00,2024-10-28 21:13,1.2,aggTrades file; one-minute klines of the API
+"metrics, daily",all contracts,2021-12-04 05:00,2021-12-04 05:00,0.0,nowhere
+"metrics, daily",all contracts,2024-02-16 13:35,2024-02-16 23:55,10.3,nowhere
+"premiumIndexKlines, monthly",1000SHIBUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",1INCHUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",AAVEUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ADAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ALGOUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ALICEUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ALPHAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ANKRUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ATOMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",AVAXUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",AXSUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BAKEUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BALUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BANDUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BATUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BCHUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BELUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BLZUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BNBUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",BTCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",CELRUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",CHRUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",CHZUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",COMPUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",COTIUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",CRVUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",CTKUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",CVCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",DASHUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",DENTUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",DOGEUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",DOTUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",EGLDUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ENJUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ETCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ETHUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",FILUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",FLMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",FTMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",GRTUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",HBARUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",HOTUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ICPUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ICXUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",IOSTUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",IOTAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",KAVAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",KNCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",KSMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",LINAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",LINKUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",LITUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",LRCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",LTCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",MANAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",MKRUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",MTLUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",NEARUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",NEOUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",NKNUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",OCEANUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",OGNUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",OMGUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ONEUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ONTUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",QTUMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",REEFUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",RENUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",RLCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",RSRUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",RUNEUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",RVNUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SANDUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SCUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SFPUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SKLUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SNXUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SOLUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",STMXUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",STORJUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",SUSHIUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",THETAUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",TRBUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",TRXUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",UNFIUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",UNIUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",VETUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",WAVESUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",XEMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",XLMUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",XMRUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",XRPUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",XTZUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",YFIUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ZECUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ZENUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ZILUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",ZRXUSDT,2021-07-01 00:00,2021-07-01 23:00,24,daily file
+"premiumIndexKlines, monthly",1000SHIBUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",1INCHUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",AAVEUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ADAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ALGOUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ALICEUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ALPHAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ANKRUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ATOMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",AVAXUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",AXSUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BAKEUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BALUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BANDUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BATUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BCHUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BELUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BLZUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BNBUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BTCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",CELRUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",CHRUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",CHZUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",COMPUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",COTIUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",CRVUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",CTKUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",CVCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",DASHUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",DENTUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",DOGEUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",DOTUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",EGLDUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ENJUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ETCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ETHUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",FILUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",FLMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",FTMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",GRTUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",GTCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",HBARUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",HOTUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ICPUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ICXUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",IOSTUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",IOTAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",KAVAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",KNCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",KSMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",LINAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",LINKUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",LITUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",LRCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",LTCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",MANAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",MKRUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",MTLUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",NEARUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",NEOUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",NKNUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",OCEANUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",OGNUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",OMGUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ONEUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ONTUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",QTUMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",REEFUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",RENUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",RLCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",RSRUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",RUNEUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",RVNUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SANDUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SCUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SFPUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SKLUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SNXUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SOLUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",STMXUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",STORJUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",SUSHIUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",THETAUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",TRBUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",TRXUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",UNFIUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",UNIUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",VETUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",WAVESUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",XEMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",XLMUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",XMRUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",XRPUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",XTZUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",YFIUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ZECUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ZENUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ZILUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",ZRXUSDT,2021-07-24 00:00,2021-07-27 23:00,96,daily file
+"premiumIndexKlines, monthly",BNXUSDT,2022-06-19 00:00,2022-06-19 23:00,24,daily file
+"premiumIndexKlines, monthly",1000LUNCUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",1000SHIBUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",1000XECUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",1INCHUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",AAVEUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ADAUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ALGOUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ALICEUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ALPHAUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ANKRUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",APEUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",API3USDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ARUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ATAUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",AVAXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",AXSUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BAKEUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BALUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BANDUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BATUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BCHUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BELUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BLZUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BNBUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BNXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",BTCUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",C98USDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CELOUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CELRUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CHRUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CHZUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",COMPUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",COTIUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CRVUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CTKUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CVCUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",CVXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DARUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DASHUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DENTUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DOGEUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DOTUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DUSKUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",DYDXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",EGLDUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ENJUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ENSUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ETCUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ETHUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",FILUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",FTTUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",GALAUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ICXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",INJUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",IOSTUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",JASMYUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",KAVAUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",KLAYUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",LINKUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",LPTUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",MTLUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",NEOUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",NKNUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ONTUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",QTUMUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",RAYUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",REEFUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",RENUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",RUNEUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",SFPUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",SNXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",SPELLUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",STGUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",STMXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",THETAUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",UNIUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",WOOUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",XMRUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",XTZUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",ZRXUSDT,2022-10-02 00:00,2022-10-02 23:00,24,daily file
+"premiumIndexKlines, monthly",1000LUNCUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",1000XECUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",ANKRUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",API3USDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",ARUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",ATAUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",AVAXUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",AXSUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",BALUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",BANDUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",BLZUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",BNBUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",BNXUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",BTCUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",CHRUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",COMPUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",COTIUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",CRVUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",CTKUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",CTSIUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",DENTUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",DOTUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",ENJUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",FXSUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",GALAUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",HOOKUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",ICXUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",INJUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",KLAYUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",LINKUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",LPTUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",MAGICUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",MTLUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",NEOUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",NKNUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",ONTUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",QTUMUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",REEFUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",RENUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",RUNEUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",SFPUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",SNXUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",SPELLUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",STGUSDT,2023-02-24 00:00,2023-02-24 23:00,24,daily file
+"premiumIndexKlines, monthly",1INCHUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",AAVEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ADAUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",AGIXUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ALGOUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ALICEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ALPHAUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",APEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",APTUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ARPAUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ASTRUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ATOMUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",BAKEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",BATUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",BCHUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",BELUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",C98USDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",CELOUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",CELRUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",CFXUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",CHZUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",DARUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",DASHUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",DGBUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",DOGEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",DUSKUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",DYDXUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",EGLDUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ENSUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ETCUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ETHUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",FETUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",FILUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",FLMUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",FLOWUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",FTMUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",GMTUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",GRTUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",GTCUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",HBARUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",HIGHUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",HOTUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ICPUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",IDUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",IMXUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",IOTAUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",KNCUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",KSMUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LDOUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LINAUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LITUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LQTYUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LRCUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LTCUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",LUNA2USDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",MANAUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",MASKUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",MKRUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",NEARUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",OCEANUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",OGNUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",OMGUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ONEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",OPUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",PEOPLEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",PERPUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",QNTUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",RLCUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ROSEUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",RSRUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",RVNUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",SANDUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",SKLUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",SOLUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",STORJUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",SUSHIUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",TRBUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",TRXUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",UNFIUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",VETUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",WAVESUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",XEMUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",XLMUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",XRPUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",YFIUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ZECUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ZENUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",ZILUSDT,2023-04-09 00:00,2023-04-09 23:00,24,daily file
+"premiumIndexKlines, monthly",0GUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",1000BONKUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",1000FLOKIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",1000LUNCUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",1000PEPEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",1000SHIBUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AAVEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ACTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ADAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AEROUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AGLDUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AGTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AIAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AIGENSYNUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AIOTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AIOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AKTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ALGOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ALICEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ALLOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ALTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",APEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",APRUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",APTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ARBUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ARKMUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ARUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ASTERUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ATOMUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ATUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AVAXUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AXSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",AZTECUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BABYUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BANANAS31USDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BANKUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BASEDUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BASUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BCHUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BEATUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BELUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BERAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BICOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BILLUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BIOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BLESSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BLUAIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BNBUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BRUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BSBUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BTCUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",BUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CAKEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CCUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CFGUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CHIPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CHZUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CLOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",COAIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",CRVUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DASHUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DEXEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DOGEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DOGSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DOTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DRIFTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",DYDXUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",EDENUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",EDGEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",EIGENUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ENAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ENJUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ENSOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",EPICUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ESPORTSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ETCUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ETHFIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ETHUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",EVAAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",FARTCOINUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",FETUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",FFUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",FIDAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",FILUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",FOLKSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GALAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GENIUSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GIGGLEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GMTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GPSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GRASSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GUAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GUNUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",GWEIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HBARUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HEIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HIVEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HMSTRUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HOLOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HOMEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",HYPEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ICPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",IDOLUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",IDUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",INITUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",INJUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",INUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",IOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",IRYSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",JCTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",JELLYJELLYUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",JSTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",JTOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",JUPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",KAITOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",KATUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",KITEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LABUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LAYERUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LDOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LINKUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LITUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LTCUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",LUMIAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MAGMAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MANTAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MEGAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MEMEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",METUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MITOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MMTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MONUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MORPHOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MOVEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",MYXUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",NEARUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",NFPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",NIGHTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",NILUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",NOMUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",NOTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ONDOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",OPENUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",OPGUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",OPNUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",OPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ORCAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ORDIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PARTIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PENDLEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PENGUUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PHAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PIEVERSEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PIPPINUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PLAYUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PLUMEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",POLUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",POPCATUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PORTALUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",POWERUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",POWRUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PRLUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PROVEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PUMPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",PYTHUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",RAVEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",RENDERUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",RESOLVUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",RIFUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",RIVERUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ROBOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",RONINUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SAGAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SAHARAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SANDUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SEIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SENTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SIRENUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SKYAIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SLXUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SOLUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SOONUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SPACEUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SPXUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",STGUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",STRKUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SUIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SUSHIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",SYNUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TACUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TAOUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TIAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TNSRUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TRUMPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",TRXUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",UAIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",UBUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",UNIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",USELESSUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",USUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",VELVETUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",VICUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",VIRTUALUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",VVVUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",WIFUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",WLDUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",WLFIUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",WUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",XANUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",XLMUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",XMRUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",XPLUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",XRPUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZAMAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZBTUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZECUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZENUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZEREBROUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZORAUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly",ZROUSDT,2026-06-29 00:00,2026-06-29 23:00,24,daily file
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-04-29 00:00,2026-05-05 23:00,168,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-04-29 00:00,2026-05-05 23:00,168,API
+"premiumIndexKlines, monthly and daily",CFGUSDT,2026-04-29 00:00,2026-05-21 23:00,552,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-04-29 00:00,2026-05-08 23:00,240,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-04-29 00:00,2026-05-02 23:00,96,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-05-02 00:00,2026-05-04 23:00,72,API
+"premiumIndexKlines, monthly and daily",AZTECUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",GWEIUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",INXUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",KATUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",MEGAUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-05-04 00:00,2026-05-08 23:00,120,API
+"premiumIndexKlines, monthly and daily",ROBOUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",SPACEUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",TRIAUSDT,2026-05-04 00:00,2026-05-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",AIGENSYNUSDT,2026-05-07 00:00,2026-05-08 23:00,48,API
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-05-07 00:00,2026-05-08 23:00,48,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-05-07 00:00,2026-05-08 23:00,48,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-05-07 00:00,2026-05-08 23:00,48,API
+"premiumIndexKlines, monthly and daily",KATUSDT,2026-05-09 00:00,2026-05-09 23:00,24,API
+"premiumIndexKlines, monthly and daily",AIGENSYNUSDT,2026-05-10 00:00,2026-05-15 23:00,144,API
+"premiumIndexKlines, monthly and daily",CHIPUSDT,2026-05-10 00:00,2026-05-11 23:00,48,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-05-10 00:00,2026-05-15 23:00,144,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-05-10 00:00,2026-05-11 23:00,48,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-05-10 00:00,2026-05-10 23:00,24,API
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-05-11 00:00,2026-05-29 23:00,456,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-05-11 00:00,2026-05-17 23:00,168,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-05-11 00:00,2026-05-16 23:00,144,API
+"premiumIndexKlines, monthly and daily",AZTECUSDT,2026-05-12 00:00,2026-05-12 23:00,24,API
+"premiumIndexKlines, monthly and daily",GWEIUSDT,2026-05-12 00:00,2026-05-12 23:00,24,API
+"premiumIndexKlines, monthly and daily",INXUSDT,2026-05-12 00:00,2026-05-12 23:00,24,API
+"premiumIndexKlines, monthly and daily",MEGAUSDT,2026-05-12 00:00,2026-05-12 23:00,24,API
+"premiumIndexKlines, monthly and daily",TRIAUSDT,2026-05-12 00:00,2026-05-12 23:00,24,API
+"premiumIndexKlines, monthly and daily",CHIPUSDT,2026-05-13 00:00,2026-05-18 23:00,144,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-05-13 00:00,2026-05-17 23:00,120,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-05-13 00:00,2026-05-18 23:00,144,API
+"premiumIndexKlines, monthly and daily",AIGENSYNUSDT,2026-05-17 00:00,2026-05-17 23:00,24,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-05-17 00:00,2026-05-27 23:00,264,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-05-18 00:00,2026-05-18 23:00,24,API
+"premiumIndexKlines, monthly and daily",AIGENSYNUSDT,2026-05-19 00:00,2026-05-29 23:00,264,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-05-19 00:00,2026-05-21 23:00,72,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-05-19 00:00,2026-05-22 23:00,96,API
+"premiumIndexKlines, monthly and daily",CHIPUSDT,2026-05-20 00:00,2026-05-29 23:00,240,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-05-20 00:00,2026-05-21 23:00,48,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-05-21 00:00,2026-05-22 23:00,48,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-05-23 00:00,2026-06-01 23:00,240,API
+"premiumIndexKlines, monthly and daily",CFGUSDT,2026-05-23 00:00,2026-05-23 23:00,24,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-05-23 00:00,2026-06-09 23:00,432,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-05-24 00:00,2026-06-02 23:00,240,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-05-24 00:00,2026-05-29 23:00,144,API
+"premiumIndexKlines, monthly and daily",CFGUSDT,2026-05-25 00:00,2026-05-29 23:00,120,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-05-29 00:00,2026-06-03 23:00,144,API
+"premiumIndexKlines, monthly and daily",AIGENSYNUSDT,2026-05-31 00:00,2026-06-28 23:00,696,API
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-05-31 00:00,2026-06-12 23:00,312,API
+"premiumIndexKlines, monthly and daily",CFGUSDT,2026-05-31 00:00,2026-06-09 23:00,240,API
+"premiumIndexKlines, monthly and daily",CHIPUSDT,2026-05-31 00:00,2026-06-09 23:00,240,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-05-31 00:00,2026-06-01 23:00,48,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-06-03 00:00,2026-06-06 23:00,96,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-06-03 00:00,2026-06-03 23:00,24,API
+"premiumIndexKlines, monthly and daily",SLXUSDT,2026-06-03 00:00,2026-06-04 23:00,48,API
+"premiumIndexKlines, monthly and daily",AZTECUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",BILLUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-06-04 00:00,2026-06-07 23:00,96,API
+"premiumIndexKlines, monthly and daily",GWEIUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",KATUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",OPNUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",ROBOUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",SPACEUSDT,2026-06-04 00:00,2026-06-04 23:00,24,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-06-05 00:00,2026-06-06 23:00,48,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-06-05 00:00,2026-06-12 23:00,192,API
+"premiumIndexKlines, monthly and daily",BILLUSDT,2026-06-06 00:00,2026-06-10 23:00,120,API
+"premiumIndexKlines, monthly and daily",SLXUSDT,2026-06-06 00:00,2026-06-09 23:00,96,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-06-08 00:00,2026-06-09 23:00,48,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-06-08 00:00,2026-06-12 23:00,120,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-06-11 00:00,2026-06-22 23:00,288,API
+"premiumIndexKlines, monthly and daily",CFGUSDT,2026-06-11 00:00,2026-06-28 23:00,432,API
+"premiumIndexKlines, monthly and daily",CHIPUSDT,2026-06-11 00:00,2026-06-28 23:00,432,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-06-11 00:00,2026-06-12 23:00,48,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-06-11 00:00,2026-06-22 23:00,288,API
+"premiumIndexKlines, monthly and daily",SLXUSDT,2026-06-11 00:00,2026-06-12 23:00,48,API
+"premiumIndexKlines, monthly and daily",BILLUSDT,2026-06-13 00:00,2026-06-22 23:00,240,API
+"premiumIndexKlines, monthly and daily",GWEIUSDT,2026-06-13 00:00,2026-06-13 23:00,24,API
+"premiumIndexKlines, monthly and daily",MEGAUSDT,2026-06-13 00:00,2026-06-13 23:00,24,API
+"premiumIndexKlines, monthly and daily",SPACEUSDT,2026-06-13 00:00,2026-06-13 23:00,24,API
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-06-14 00:00,2026-06-20 23:00,168,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-06-14 00:00,2026-06-22 23:00,216,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-06-14 00:00,2026-06-22 23:00,216,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-06-14 00:00,2026-06-22 23:00,216,API
+"premiumIndexKlines, monthly and daily",SLXUSDT,2026-06-14 00:00,2026-06-22 23:00,216,API
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-06-22 00:00,2026-06-24 23:00,72,API
+"premiumIndexKlines, monthly and daily",BILLUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",BSBUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",EDGEUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",GENIUSUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",OPGUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",PRLUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",SLXUSDT,2026-06-24 00:00,2026-06-28 23:00,120,API
+"premiumIndexKlines, monthly and daily",BASEDUSDT,2026-06-26 00:00,2026-06-28 23:00,72,API
