@@ -50,7 +50,8 @@ Days missing in the monthly `premiumIndexKlines` files, whole in the daily files
 - Both ratios of the top traders are empty from 20 January to 14 December 2022, apart from 27 May to 24 June and three single days. The takers' ratio is empty from 20 January to 9 May 2022, apart from the same three days.
 - 16 February 2024 ends at 13:30 UTC for every contract. The API keeps open interest for 30 days only, so that is gone.
 - Now and then one line gives an open interest of zero for a hundred contracts and more, for example on 11 April 2025 at 13:00 and on 21 July 2025 at 17:00. Read zero as missing.
-- On some days the lines are not in the order of time, for example on 13 and 18 December 2023 and on 21 July 2025. Sort them first.
+- **Sort the rows by `create_time` first.** Nearly all daily files since 2024 are no longer in the order of time: Binance wrote the days up to 15 November 2026 anew between mid-November and 22 December 2026.
+- **`create_time` is the end of the 5-minute window** in every file as it lies there now. Files of 25 June to 15 November 2026 that were saved before the rewrite carry the start instead: add five minutes, or load them again. Checked on 72 files of six contracts against the taker volume of the 5-minute bars ([how](https://github.com/binance/binance-public-data/issues/558#issuecomment-8198170186)).
 
 ## Files that go on after the end
 
@@ -64,6 +65,6 @@ The funding files: 2.77 million payments, not one missing. The trade files were 
 
 ---
 
-Counted on 28 December 2026. Binance may repair a file at any time; if you know a gap that is not in the list, or one that has been closed, please open an issue. The longer story is [here](https://goat-lighthouse.site/journal/binance-futures-data-missing-days). Not connected with Binance.
+Counted on 28 December 2026, the metrics files looked at again on 29 December. Binance may repair a file at any time; if you know a gap that is not in the list, or one that has been closed, please open an issue. The longer story is [here](https://goat-lighthouse.site/journal/binance-futures-data-missing-days). Not connected with Binance.
 
 Takashi Doyle. The program is under the MIT license, the list is free for any use.
